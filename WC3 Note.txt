@@ -76,6 +76,9 @@ Plaguelands
 Nighthaven
   swamp island
 
+Demon'sCrossing
+  demons and mushroom trees
+
 WizardsRetreat
   very deliberate bow-tie shape
 
@@ -96,14 +99,10 @@ IceCrown
 
 Human01
   orcs invade village
-Human03
-  two farms and a village
 Human04
   village threatened by undead
 Human05
   village and farms, two undead bases
-Human06
-  city with a zoo(?)
 Human08
   peninsulas with undead
 Human09
@@ -134,10 +133,6 @@ Prologue01
   basic forest trail
 Prologue02
   village w/ graveyard
-Undead01
-  winding village
-Undead03
-  elven towns
 Undead06
   many orcish bases in snow
 Undead08
