@@ -165,5 +165,11 @@ NightElfX08
   undead along middle river
 OrcX01_05
   many thunder lizards in the barrens
+UndeadX01
+  winding forest with towns and farms
+UndeadX02
+  complex city invaded by undead
+Undead03X
+  towns sieged by undead and ogres
 
 
